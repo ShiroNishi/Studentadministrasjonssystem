@@ -11,6 +11,14 @@ namespace Studentadministrasjonssystem
         public string StudyProgram;
         public int StudentID;
 
+        public Student(string name, int age, string studyProgram, int studentID)
+        {
+            Name = name;
+            Age = age;
+            StudyProgram = studyProgram;
+            StudentID = studentID;
+        }
+
         public void PrintInfo()
         {
             Console.WriteLine("Student informasjon:");

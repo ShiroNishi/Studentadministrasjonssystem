@@ -6,11 +6,18 @@ using System.Xml.Linq;
 
 namespace Studentadministrasjonssystem
 {
-    internal class Karakter
+    internal class Grade
     {
         public int Student; //Ref to StudentID
         public int Subject; //Ref to Subject Code
-        public int Value;
+        public string Value; //Karakterverdi
+
+        public Grade(int student, int subject, string value)
+        {
+            Student = student;
+            Subject = subject;
+            Value = value;
+        }
 
         public void PrintInfo()
         {

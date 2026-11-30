@@ -4,11 +4,17 @@ using System.Text;
 
 namespace Studentadministrasjonssystem
 {
-    internal class Fag
+    internal class Subject
     {
         public string Name;
         public int Code;
         public int Points;
+        public Subject(string name, int code, int points)
+        {
+            Name = name;
+            Code = code;
+            Points = points;
+        }
 
         public void PrintInfo()
         {
