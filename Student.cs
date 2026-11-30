@@ -13,10 +13,10 @@ namespace Studentadministrasjonssystem
 
         public void PrintInfo()
         {
-            Console.WriteLine("Student Information:");
-            Console.WriteLine($"Name: {Name}");
-            Console.WriteLine($"Age: {Age}");
-            Console.WriteLine($"Study Program: {StudyProgram}");
+            Console.WriteLine("Student informasjon:");
+            Console.WriteLine($"Navn: {Name}");
+            Console.WriteLine($"Alder: {Age}");
+            Console.WriteLine($"Studieprogam: {StudyProgram}");
             Console.WriteLine($"ID: {StudentID}");
         }
 
