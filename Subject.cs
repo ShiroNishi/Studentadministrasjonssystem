@@ -21,7 +21,7 @@ namespace Studentadministrasjonssystem
             Console.WriteLine("Fag informasjon:");
             Console.WriteLine($"Navn: {Name}");
             Console.WriteLine($"Fagkode: {Code}");
-            Console.WriteLine($"Studiepoeng: {Points}");
+            Console.WriteLine($"Studiepoeng: {Points}\n");
         }
 
     }

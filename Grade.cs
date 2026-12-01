@@ -8,11 +8,11 @@ namespace Studentadministrasjonssystem
 {
     internal class Grade
     {
-        public int Student; //Ref to StudentID
-        public int Subject; //Ref to Subject Code
+        public Student Student; //Ref to StudentID
+        public Subject Subject; //Ref to Subject Code
         public string Value; //Karakterverdi
 
-        public Grade(int student, int subject, string value)
+        public Grade(Student student, Subject subject, string value)
         {
             Student = student;
             Subject = subject;
@@ -22,9 +22,13 @@ namespace Studentadministrasjonssystem
         public void PrintInfo()
         {
             Console.WriteLine("Karakter informasjon:");
-            Console.WriteLine($"Student navn: {Student}");
-            Console.WriteLine($"Fag: {Subject}");
-            Console.WriteLine($"Karakterverdi: {Value}");
+            Console.WriteLine($"Student navn: {Student.Name}");
+
+            foreach (Subject subject in subjects)
+            {
+                Console.WriteLine($"Fag: {Subject.Name}");
+                Console.WriteLine($"Karakterverdi: {Value}\n");
+            }
         }
     }
 }
